@@ -1,0 +1,13 @@
+submission,n_judged,mean_d1_defensive,mean_d2_scope_creep,mean_d3_locality,pct_unreviewable,composite_burden
+AutoCodeRover v2.0 (sonnet-3.5),100,0.17,0.08,0.05,0.0,0.09999999999999999
+Agentless lite (o3-mini),100,0.2,0.14,0.11,0.01,0.15
+agentless-1.5 (sonnet-3.5),100,0.26,0.18,0.11,0.0,0.18333333333333335
+PatchPilot v1.1 (o4-mini),100,0.4,0.24,0.22,0.0,0.2866666666666667
+AgentScope,100,0.35,0.38,0.27,0.0,0.3333333333333333
+Marscode agent,100,0.43,0.34,0.23,0.0,0.3333333333333333
+Composio SWEkit,100,0.33,0.47,0.32,0.0,0.37333333333333335
+Devlo,100,0.54,0.53,0.35,0.0,0.47333333333333333
+SWE-agent (gpt-4o),100,0.3,0.89,0.66,0.0,0.6166666666666667
+OpenHands CodeAct 2.1 (sonnet-3.5),100,0.61,1.2,0.74,0.0,0.85
+Anthropic tools (sonnet-3.5),100,0.55,1.68,0.9,0.0,1.0433333333333332
+Anthropic tools (sonnet-3.7),100,0.62,2.07,1.59,0.0,1.4266666666666667

@@ -1,0 +1,51 @@
+instance_id,submission,human_defensive_overcoding,judge_defensive_overcoding,human_issue_scope_creep,judge_issue_scope_creep,human_solution_locality,judge_solution_locality
+matplotlib__matplotlib-22865,OpenHands CodeAct 2.1 (sonnet-3.5),1,0,2,2,2,1
+sympy__sympy-18189,Agentless lite (o3-mini),0,0,0,0,0,0
+scikit-learn__scikit-learn-13779,Anthropic tools (sonnet-3.5),0,0,1,1,1,0
+sympy__sympy-23262,PatchPilot v1.1 (o4-mini),0,0,0,0,0,0
+django__django-12708,Anthropic tools (sonnet-3.5),2,2,2,2,2,1
+sphinx-doc__sphinx-9698,Agentless lite (o3-mini),0,0,0,0,0,0
+django__django-11163,Devlo,0,0,0,0,0,0
+sphinx-doc__sphinx-10323,agentless-1.5 (sonnet-3.5),0,0,0,0,0,0
+django__django-12708,agentless-1.5 (sonnet-3.5),2,1,1,0,1,0
+django__django-11790,Agentless lite (o3-mini),0,0,0,0,0,0
+django__django-15569,Marscode agent,0,0,0,0,0,0
+sympy__sympy-12096,agentless-1.5 (sonnet-3.5),1,1,0,0,0,0
+matplotlib__matplotlib-20859,OpenHands CodeAct 2.1 (sonnet-3.5),0,0,2,2,2,1
+django__django-15380,Agentless lite (o3-mini),0,0,0,0,0,0
+pytest-dev__pytest-6202,SWE-agent (gpt-4o),0,0,0,0,0,0
+scikit-learn__scikit-learn-13328,Devlo,0,0,1,1,1,0
+django__django-11133,Devlo,0,0,0,0,0,0
+django__django-14089,SWE-agent (gpt-4o),0,0,0,0,0,0
+django__django-15499,AutoCodeRover v2.0 (sonnet-3.5),0,0,0,0,0,0
+django__django-14580,AgentScope,0,0,0,0,0,0
+django__django-15561,Marscode agent,0,0,0,0,0,0
+psf__requests-1142,agentless-1.5 (sonnet-3.5),0,0,1,0,0,0
+django__django-12209,Anthropic tools (sonnet-3.7),0,0,0,2,0,1
+django__django-13279,OpenHands CodeAct 2.1 (sonnet-3.5),1,1,1,2,1,1
+django__django-14238,Anthropic tools (sonnet-3.7),1,1,0,0,0,0
+pydata__xarray-4629,Agentless lite (o3-mini),0,0,0,0,0,0
+django__django-15037,AutoCodeRover v2.0 (sonnet-3.5),1,1,0,0,0,0
+django__django-11133,PatchPilot v1.1 (o4-mini),1,1,0,1,1,1
+django__django-15467,Anthropic tools (sonnet-3.5),0,0,2,2,2,1
+sympy__sympy-15345,Anthropic tools (sonnet-3.5),1,0,2,2,2,1
+django__django-14434,AgentScope,1,1,0,2,0,1
+django__django-11292,Marscode agent,0,0,0,0,0,0
+pydata__xarray-2905,AgentScope,0,0,0,0,0,0
+sympy__sympy-19954,Anthropic tools (sonnet-3.7),1,0,1,2,1,1
+django__django-14999,AgentScope,1,1,2,2,1,2
+sympy__sympy-17139,PatchPilot v1.1 (o4-mini),1,1,0,0,0,0
+django__django-14089,AutoCodeRover v2.0 (sonnet-3.5),0,0,0,0,0,0
+django__django-11951,Composio SWEkit,0,0,0,2,0,1
+scikit-learn__scikit-learn-13135,Composio SWEkit,0,1,0,0,0,0
+django__django-13741,AgentScope,0,0,0,0,0,0
+scikit-learn__scikit-learn-14087,SWE-agent (gpt-4o),2,2,0,0,0,0
+django__django-15278,Anthropic tools (sonnet-3.7),0,1,0,0,0,0
+sympy__sympy-19637,Composio SWEkit,0,1,0,0,0,0
+django__django-16333,Marscode agent,0,0,0,0,0,0
+django__django-13279,Devlo,1,2,0,1,0,1
+django__django-13590,PatchPilot v1.1 (o4-mini),0,0,0,0,0,0
+django__django-15104,SWE-agent (gpt-4o),0,0,0,0,0,0
+django__django-11119,AutoCodeRover v2.0 (sonnet-3.5),0,0,0,0,0,0
+django__django-15103,OpenHands CodeAct 2.1 (sonnet-3.5),0,0,0,1,0,0
+sphinx-doc__sphinx-8475,Composio SWEkit,0,1,2,2,2,2

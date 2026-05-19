@@ -1,0 +1,13 @@
+submission,n_attempted,n_applied,n_resolved,pass_rate
+AgentScope,498,498,317,0.634
+Agentless lite (o3-mini),489,489,212,0.424
+Anthropic tools (sonnet-3.5),483,483,245,0.49
+Anthropic tools (sonnet-3.7),500,499,316,0.632
+AutoCodeRover v2.0 (sonnet-3.5),496,496,231,0.462
+Composio SWEkit,486,486,196,0.392
+Devlo,500,500,271,0.542
+Marscode agent,474,474,243,0.486
+OpenHands CodeAct 2.1 (sonnet-3.5),493,493,265,0.53
+PatchPilot v1.1 (o4-mini),486,486,323,0.646
+SWE-agent (gpt-4o),446,446,116,0.232
+agentless-1.5 (sonnet-3.5),496,496,254,0.508

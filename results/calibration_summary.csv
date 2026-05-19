@@ -1,0 +1,4 @@
+dimension,n,exact_agreement,within_one_agreement,cohen_kappa,cohen_kappa_linear,judge_minus_human_mean
+D1 defensive over-coding,50,0.82,1.0,0.6069868995633187,0.6671597633136094,0.02
+D2 issue-scope creep,50,0.8,0.94,0.5708154506437768,0.6467391304347826,0.18
+D3 solution locality,50,0.74,1.0,0.39365671641791045,0.5227606461086637,-0.06

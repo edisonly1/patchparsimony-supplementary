@@ -1,0 +1,9 @@
+anthropic>=0.102.0
+pandas>=2.0
+numpy>=1.26
+scipy>=1.10
+pyarrow>=14.0
+matplotlib>=3.7
+pydantic>=2.0
+requests>=2.31
+adjustText>=1.0
